@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1518">
+<meta name="description" content="59 秒飞越西南交通大学九里校区。从南门到镜湖，18 处地标，2K 60 帧。">
+<title>九里晴昼 · Jiuli Flythrough</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:#0c1518;color:#f7f4e9;font:16px/1.6 system-ui,'Microsoft YaHei',sans-serif}
+main{width:min(94vw,1440px,calc(158svh - 150px));min-width:min(94vw,640px);padding:20px 0}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+header{margin-bottom:14px}
+h1{font-size:clamp(21px,2.3vw,32px);letter-spacing:.08em;margin:0}
+span{color:#abbfc1;font-size:14px}
+video{display:block;background:#000;width:100%;aspect-ratio:16/9;border-radius:6px}
+footer{margin-top:16px;font-size:15px}
+a{color:#f6d79b;text-decoration:none;padding-block:5px}
+a:hover,a:focus-visible{text-decoration:underline}
+@media(orientation:landscape) and (max-height:540px){main{width:100%;min-width:0;padding:0}video{height:100svh}header{display:none}footer{padding:0 4vw 12px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>九里晴昼</h1><span>西南交通大学九里校区 · 2K / 60 fps · 59.52 秒</span></header>
+<video aria-label="九里晴昼校园飞行短片，含 18 处地标字卡，无声" controls autoplay muted playsinline preload="metadata" poster="poster.jpg" src="jiuli.mp4">
+请使用下方链接下载影片。
+</video>
+<footer><a href="https://github.com/Zzengy-lab/jiuli-flythrough">← 项目源码与校园模型</a><a href="https://github.com/Zzengy-lab/jiuli-flythrough/releases/download/v1.0.0/Jiuli_2K.mp4">下载 2K 原片（578 MB） ↓</a></footer>
+</main>
+</body>
+</html>
