@@ -1,10 +1,14 @@
 # 九里晴昼 · Jiuli Flythrough
 
+**[▶ 在线播放完整影片 · 59.52 秒](https://zzengy-lab.github.io/jiuli-flythrough/)**　·　[下载 2K 原片（578 MB）](https://github.com/Zzengy-lab/jiuli-flythrough/releases/download/v1.0.0/Jiuli_2K.mp4)
+
+[![点击播放《九里晴昼》完整影片，2560 × 1440，60 fps](docs/film.webp)](https://zzengy-lab.github.io/jiuli-flythrough/)
+
 从西南交通大学九里校区南门起飞，掠过零号教学楼，在蓝色跑道上压弯，最后贴着镜湖拉升，回望校园。
 
-**[下载 Blender 工程](https://github.com/Zzengy-lab/jiuli-flythrough/releases/latest) · [查看 18 个地标](docs/landmarks.jpg) · [查看模型和航线检查结果](docs/checks.json)**
+在线版由原片压缩，保留 2560 × 1440、60 fps 和完整 3,571 帧。影片无声，包含 18 处地标字卡。原片采用制作时的题字与校徽，开源工程使用可再分发的字体及简化标识。
 
-![南门，第 40 帧，公开版 OpenGL 实拍输出](docs/south.jpg)
+**[下载 Blender 工程](https://github.com/Zzengy-lab/jiuli-flythrough/releases/latest) · [查看 18 个地标](docs/landmarks.jpg) · [查看模型和航线检查结果](docs/checks.json)**
 
 这是一套非官方的校园三维重建与飞行摄影工程。仓库包含可编辑的校园网格、程序化建模脚本、逐帧相机、地标字卡、OpenGL 渲染器和视频验收脚本。下载源码后可以离线重建场景，无需原作者的工作目录、参考照片或云端服务。
 
@@ -17,7 +21,7 @@
 
 从 [Releases](https://github.com/Zzengy-lab/jiuli-flythrough/releases) 下载 `Jiuli_South.blend`，用 Blender 5.3.1 打开。主相机为 `FPV • 60p`。可直接跳到第 1743 帧看田径场、第 2239 帧看三食堂、第 2612 帧看西门、第 3077 帧看镜湖。
 
-**要得到上图的蓝天和地标字卡，请使用下方的 preview 或 film 命令。** Blender 自带的 Cycles 工程使用 AgX 色彩管理和独立的天空、材质与光照。F12 输出的颜色会有差异，画面不含后期字卡。
+**要复现影片的蓝天和地标字卡，请使用下方的 preview 或 film 命令。** [查看公开版南门样张](docs/south.jpg)。 Blender 自带的 Cycles 工程使用 AgX 色彩管理和独立的天空、材质与光照。F12 输出的颜色会有差异，画面不含后期字卡。
 
 ## 从源码重建
 
